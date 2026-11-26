@@ -37,19 +37,17 @@ export default function Hero() {
           <a
             href="https://github.com/devil2345674"
             target="_blank"
-            rel="noreferrer"
-            className="hero-btn secondary"
+            rel="noopener noreferrer"
           >
-            GitHub ↗
+            GitHub
           </a>
 
           <a
             href="https://www.linkedin.com/in/rama-subrahmanyam-guttula-b96bb22b2"
             target="_blank"
-            rel="noreferrer"
-            className="hero-btn secondary"
+            rel="noopener noreferrer"
           >
-            LinkedIn ↗
+            LinkedIn
           </a>
 
         </div>
